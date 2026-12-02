@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "581d3675787fc6db34f1536a0dc5376f868469961fb2df12c156eb7ec7c8f3cb",
+      "source": "azoth/packages/libs/imgui_system/CMakeLists.txt"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "README.md": {
+      "sha256": "bcb9c2d800d1e9a0cc813cea4dbd94263a176819bc737a875b6d6c5e025056de",
+      "source": "azoth/packages/libs/imgui_system/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "433fe23cd60f4de9d0996c612f7af3cf14a96ce1280592ae436bc0504c6eb520",
+      "source": "azoth/packages/libs/imgui_system/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/imgui_system/imgui_system.hpp": {
+      "sha256": "ad77f09834c5b3fd5f578d7486d1c6c91c96013974f548315ffbb8dae9377d34",
+      "source": "azoth/lib/include/azoth/imgui_system/imgui_system.hpp"
+    },
+    "lib/include/azoth/imgui_system/ui_theme.hpp": {
+      "sha256": "a3c93125b61a0e9ce207fffd26452ed5264c6ea3b1be9a8298d50240af2eeb34",
+      "source": "azoth/lib/include/azoth/imgui_system/ui_theme.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/imgui_system/imgui_system.cpp": {
+      "sha256": "8bf3220503a773da045f21b392b30dc7f724e9d9552c105601e68ce4be46e474",
+      "source": "azoth/lib/src/imgui_system/imgui_system.cpp"
+    },
+    "lib/src/imgui_system/implot.cmake": {
+      "sha256": "8a78e019e1fbf3b5e6656e44dfdc62d91a1dbc5a6e26671e669e5a8d5ea3ef01",
+      "source": "azoth/lib/src/imgui_system/implot.cmake"
+    },
+    "tests/imgui_system_tests.cpp": {
+      "sha256": "3e7cd841b9778bc29c5ed487e85068c3c74eebc9d62f20b7711cabe587e852de",
+      "source": "azoth/tests/imgui_system_tests.cpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/imgui_system/imgui_system.hpp",
+      "azoth/imgui_system/ui_theme.hpp"
+    ],
+    "SOURCES": [
+      "imgui_system/imgui_system.cpp"
+    ],
+    "PRIVATE_HEADERS": [],
+    "TESTS": [
+      "imgui_system_tests.cpp"
+    ]
+  }
+}
